@@ -1,0 +1,77 @@
+﻿# ===================================
+# Python
+# ===================================
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ===================================
+# Environment variables and secrets
+# ===================================
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# ===================================
+# Certificates and private keys
+# ===================================
+certs/
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+MediFed-Secrets/
+
+# ===================================
+# Hospital runtime data
+# ===================================
+hospital_gateways/**/data/
+hospital_gateways/**/models/
+hospital_gateways/**/logs/
+
+# ===================================
+# Generated models and experiments
+# ===================================
+/models/
+/experiments/
+*.npz
+*.joblib
+*.sqlite
+*.sqlite3
+*.db
+*-wal
+*-shm
+*.log
+
+# ===================================
+# Backups
+# ===================================
+/backups/
+/hospital_gateway_backup/
+
+# ===================================
+# Frontend
+# ===================================
+node_modules/
+frontend/dist/
+
+# ===================================
+# Other local files
+# ===================================
+installed_packages.txt
+.DS_Store
+Thumbs.db
+
+hospital_gateway/api/app_before_auth.py
+
+hospital_gateway/api/app_before_auth.py
+
+hospital_gateway/api/app_before_auth.py
